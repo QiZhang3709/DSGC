@@ -1,0 +1,134 @@
+{
+  "cora": {
+    "0.25": {
+      "trial": 202,
+      "weights": {
+        "energy": 2.4533677011665045e-05,
+        "flux": 0.00022704621728964153,
+        "spectral": 5.354475562128137e-05
+      },
+      "test_accuracies": [
+        0.823,
+        0.813,
+        0.819
+      ],
+      "synthetic_nodes": 35
+    },
+    "0.5": {
+      "trial": 119,
+      "weights": {
+        "energy": 1.8830974363481135e-05,
+        "flux": 0.0172742216487988,
+        "spectral": 2.375974880923065e-05
+      },
+      "test_accuracies": [
+        0.822,
+        0.816,
+        0.82
+      ],
+      "synthetic_nodes": 70
+    },
+    "1": {
+      "trial": 159,
+      "weights": {
+        "energy": 0.00022628945330117103,
+        "flux": 0.002233692774837128,
+        "spectral": 0.08871359117779083
+      },
+      "test_accuracies": [
+        0.819,
+        0.823,
+        0.809
+      ],
+      "synthetic_nodes": 140
+    }
+  },
+  "citeseer": {
+    "0.25": {
+      "trial": 63,
+      "weights": {
+        "energy": 3.069333160410214e-05,
+        "flux": 2.5916648605884266e-05,
+        "spectral": 0.0002069886870178987
+      },
+      "test_accuracies": [
+        0.734,
+        0.733,
+        0.744
+      ],
+      "synthetic_nodes": 30
+    },
+    "0.5": {
+      "trial": 269,
+      "weights": {
+        "energy": 0.0002659423919497678,
+        "flux": 1.869006714608503e-05,
+        "spectral": 0.018157424226248005
+      },
+      "test_accuracies": [
+        0.745,
+        0.733,
+        0.747
+      ],
+      "synthetic_nodes": 60
+    },
+    "1": {
+      "trial": 254,
+      "weights": {
+        "energy": 0.00038014341841129633,
+        "flux": 2.2429133243133603e-05,
+        "spectral": 0.003571959560773942
+      },
+      "test_accuracies": [
+        0.748,
+        0.726,
+        0.749
+      ],
+      "synthetic_nodes": 120
+    }
+  },
+  "pubmed": {
+    "0.25": {
+      "trial": 294,
+      "weights": {
+        "energy": 0.0002286277706915753,
+        "flux": 0.009370425524551503,
+        "spectral": 0.00816794984065852
+      },
+      "test_accuracies": [
+        0.791,
+        0.782,
+        0.789
+      ],
+      "synthetic_nodes": 15
+    },
+    "0.5": {
+      "trial": 119,
+      "weights": {
+        "energy": 0.013281878726972394,
+        "flux": 0.01070657183793981,
+        "spectral": 0.005537565638936709
+      },
+      "test_accuracies": [
+        0.787,
+        0.794,
+        0.797
+      ],
+      "synthetic_nodes": 30
+    },
+    "1": {
+      "trial": 162,
+      "weights": {
+        "energy": 0.025843904890406805,
+        "flux": 0.0001695191378310427,
+        "spectral": 0.04328239172912841
+      },
+      "test_accuracies": [
+        0.794,
+        0.8,
+        0.793
+      ],
+      "synthetic_nodes": 60
+    }
+  }
+}
