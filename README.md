@@ -2,11 +2,11 @@
 
 This standalone example supports three workflows: train DSGC from scratch, train new graph convolutional networks (GCNs) on a saved condensed graph, or reproduce the archived test accuracies with the saved GCN weights.
 
-The raw Planetoid files for all three datasets are in `data/`. PyTorch Geometric (PyG) builds its local cache on the first run. Each of the nine dataset and reduction-rate combinations has an entry in `presets.json` and a file in `checkpoints/`. Each checkpoint contains the synthetic node features, adjacency matrix, class labels, and weights of three downstream GCNs.
+The raw Planetoid files for all three datasets are in `data/`. Each of the nine dataset and reduction-rate combinations has an entry in `presets.json` and a file in `checkpoints/`. Each checkpoint contains the synthetic node features, adjacency matrix, class labels, and weights of downstream GCNs.
 
 ## Quick start
 
-Run the commands below from this directory in your DSGC environment. The example uses Python, NumPy, SciPy, PyTorch 2.6 or later, and PyG. Training DSGC from scratch also requires `torch-sparse` and `torch-scatter` builds compatible with your PyTorch installation and, if applicable, your CUDA version. The archived training runs used PyTorch 2.11.0 and PyG 2.7.0. The example was verified on CPU with PyTorch 2.10.0 and PyG 2.7.0.
+Run the commands below from this directory in your DSGC environment.
 
 ```bash
 # 1. Reproduce the archived scores by running the three saved GCNs on the original test nodes.
